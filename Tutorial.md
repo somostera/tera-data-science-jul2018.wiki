@@ -58,15 +58,16 @@ Tutorial de ferramentas e plataformas para o bootcamp de Data Science & Machine 
 
 * Aguarde até que todo o environment seja instalado. O processo pode demorar um pouco.
 
+* Esse environment garante que você possui os pacotes instalados e atualizados para cada aula. Quando for utilizar o Anaconda Navigator, selecione sempre o environment da Tera, como no exemplo abaixo.
+
   ![Importação do Environment concluída pelo Anaconda Navigator](https://github.com/somostera/tera-dsc-abr2018/blob/master/wiki/images/anaconda_navigator_4.PNG)
 
-* Esse environment garante que você possui os pacotes instalados e atualizados para cada aula. Quando for utilizar o Anaconda Navigator, selecione sempre o environment da Tera.
 
 ## Passo 5: Abrir o Jupyter notebook da aula
 
 * Para abrir o notebook da sua aula, clique em "Home" no menu do canto esquerdo do Anaconda Navigator
 
-* Em seguida, clique em "Launch" no card do Jupyter notebook, como na foto abaixo
+* Em seguida, clique em "Launch" no card do Jupyter notebook
 
   ![Home do Anaconda Navigator com Jupyter](https://github.com/somostera/tera-dsc-abr2018/blob/master/wiki/images/anaconda_navigator_5.PNG)
 
