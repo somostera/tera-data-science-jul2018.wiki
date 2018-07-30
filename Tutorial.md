@@ -34,7 +34,7 @@ Tutorial de ferramentas e plataformas para o bootcamp de Data Science & Machine 
 
 * Pronto! Você agora já baixou os materiais necessários para continuar o setup do seu ambiente. Se você não trocou a localização original, todo o repositório estará localizado em uma pasta "GitHub" dentro dos seus Documentos
 
-  ![Local do Clone de repositório](https://github.com/somostera/tera-data-science-jul2018/blob/master/wiki/images/local.PNG)
+![Local dos arquivos do clone do repositório](https://github.com/somostera/tera-data-science-jul2018/blob/master/wiki/images/local.png)
 
 
 ## Passo 3: Instalar o Anaconda
@@ -69,7 +69,7 @@ Tutorial de ferramentas e plataformas para o bootcamp de Data Science & Machine 
 
 * Para atualizar o clone do repositório na sua máquina, é necessário clicar no botão "Fetch origin"
 
-![Atualizando o clone do repositório](https://github.com/somostera/tera-data-science-jul2018/blob/master/wiki/images/fetch.PNG)
+![Atualizando o clone do repositório](https://github.com/somostera/tera-data-science-jul2018/blob/master/wiki/images/fetch.png)
 
 * Para abrir o notebook da sua aula, clique em "Home" no menu do canto esquerdo do Anaconda Navigator
 
