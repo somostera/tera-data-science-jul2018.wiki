@@ -77,7 +77,7 @@ Tutorial de ferramentas e plataformas para o bootcamp de Data Science & Machine 
 
   ![Home do Anaconda Navigator com Jupyter](https://github.com/somostera/tera-dsc-abr2018/blob/master/wiki/images/anaconda_navigator_5.PNG)
 
-* O Jupyter será aberto em seu navegador padrão (como Chrome, Mozilla, Edge)
+* O Jupyter será aberto em seu navegador padrão (como Chrome, Firefox, Edge, Opera, etc)
 
 * Para abrir o notebook da sua aula, procure pela pasta GitHub (deve estar em Documentos) na interface do Jupyter e em seguida clique no arquivo desejado
 
